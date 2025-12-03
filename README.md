@@ -26,8 +26,7 @@
 
 ### 💻 What I Work On
 
-- 🔬 AI research & computer vision applications  
-- 🤝 Collaborative coding & academic projects with peers  
+- 🔬 AI research & computer vision applications  & Foundation models & Multimodel models- 🤝 Collaborative coding & academic projects with peers  
 - 🛠️ Tools & frameworks I frequently use:
   - Python, PyTorch, TensorFlow, OpenCV
   - Jupyter, NumPy, pandas, scikit-learn

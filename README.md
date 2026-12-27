@@ -16,7 +16,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Télécom%20Paris-Engineering-0055A4?style=for-the-badge" alt="Télécom Paris" />
   <img src="https://img.shields.io/badge/ENS%20Paris--Saclay-MVA-7B2CBF?style=for-the-badge" alt="Master MVA" />
-  <img src="https://img.shields.io/badge/EDF%20R%26D-Research%20Experience-0097A7?style=for-the-badge" alt="EDF R&D" />
   <img src="https://img.shields.io/badge/Eiffel-Excellence%20Scholarship-D4A017?style=for-the-badge" alt="Eiffel Excellence Scholarship" />
 </p>
 
@@ -27,7 +26,6 @@
   <a href="https://www.linkedin.com/in/Rayan%20Fatnassi">
     <img src="https://img.shields.io/badge/LinkedIn-Rayan%20Fatnassi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Paris%2C%20France-555555?style=flat-square" alt="Location" />
 </p>
 
 ---

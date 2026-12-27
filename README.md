@@ -184,6 +184,16 @@ A multimodal learning pipeline connecting molecular graph representations with l
 - **École Polytechnique de Tunisie** — Ranked 2nd in my cohort
 - **Eiffel Excellence Scholarship** — Recipient
 
+## Certifications & Continuous Learning
+
+**Agentic AI**
+- AI Agent Architecture — Ned Krastev
+- AI Agents in Practice — Petar Petrov
+
+**Machine Learning Engineering & MLOps**
+- Fully Automated MLOps — Stefan Micic
+- Intro to MLOps — Andrew Jones
+
 ## Leadership & Languages
 
 - Former Vice President — ACM C'EPT Student Chapter
